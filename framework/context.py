@@ -29,7 +29,7 @@ class ContextEngine:
 
     def login(self, username, password):
         lg = self.cfg["login"]
-        return self.client.post(lg["path"], json={lg.get("user_field", "username"): username,
+        return self.client.post(lg["path"], params={lg.get("user_field", "username"): username,
                                                   lg.get("password_field", "password"): password})
 
     def auth_headers(self, username):

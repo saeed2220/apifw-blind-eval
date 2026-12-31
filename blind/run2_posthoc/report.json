@@ -1,0 +1,21 @@
+{
+  "ablation": "full",
+  "endpoints_in_spec": 37,
+  "excluded_paths": [],
+  "findings": [
+    {
+      "owasp": "API8",
+      "title": "Security headers missing",
+      "probe": {
+        "method": "GET",
+        "path": "/api/users",
+        "role": null,
+        "check": "headers"
+      },
+      "confidence": "reproduced"
+    }
+  ],
+  "rejected": [],
+  "module_errors": [],
+  "budget_exhausted": []
+}

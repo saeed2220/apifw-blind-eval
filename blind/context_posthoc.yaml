@@ -1,0 +1,9 @@
+﻿spec_path: /openapi.json
+accounts:
+  - {username: admin, password: AdminPass123!, role: admin}
+  - {username: AliceSmith, password: AlicePass1!, role: customer}
+  - {username: BobJohnson, password: BobPass2@, role: customer}
+login: {path: /api/auth/login, token_field: access_token, location: query}
+owner_fields: [user_id, username, owner, user]
+protected_fields: {is_admin: true, internal_status: compromised}
+exclude_paths: []
