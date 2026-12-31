@@ -1,0 +1,14 @@
+﻿{
+  "name": "radware-vulnerable-api-application",
+  "repo_url": "https://github.com/Radware/radware-vulnerable-api-application.git",
+  "commit_sha": "d850eaf19eb5ba1383575067fc88a5460b8bd951",
+  "base_url": "http://127.0.0.1:8081",
+  "spec_path": "/openapi.json",
+  "start_command": "python -m uvicorn app.main:app --host 127.0.0.1 --port 8081",
+  "login_endpoint": "POST /api/auth/login",
+  "login_input_format": "query_params (username, password) - does NOT accept JSON request body",
+  "token_field": "access_token",
+  "token_type": "bearer",
+  "frozen_framework_tag": "blind-eval-freeze-v1",
+  "notes": "Flows/ directory excluded during Windows checkout due to ':' in filenames; does not affect FastAPI backend."
+}

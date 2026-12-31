@@ -1,0 +1,30 @@
+﻿{
+  "source": "vulnerabilities_tracking.md",
+  "commit_sha": "d850eaf19eb5ba1383575067fc88a5460b8bd951",
+  "vulnerabilities": [
+    {"id": "1.1", "owasp": "API1:2023", "method": "GET", "path": "/api/users/{victim_id}", "type": "BOLA"},
+    {"id": "1.2", "owasp": "API1:2023", "method": "PUT", "path": "/api/users/{victim_id}", "type": "BOLA"},
+    {"id": "1.3", "owasp": "API1:2023", "method": "GET", "path": "/api/users/{victim_id}/addresses", "type": "BOLA"},
+    {"id": "1.4", "owasp": "API1:2023", "method": "POST", "path": "/api/users/{victim_id}/addresses", "type": "BOLA"},
+    {"id": "1.5", "owasp": "API1:2023", "method": "PUT", "path": "/api/users/{victim_id}/addresses/{addr_id}", "type": "BOLA"},
+    {"id": "1.6", "owasp": "API1:2023", "method": "DELETE", "path": "/api/users/{victim_id}/addresses/{addr_id}", "type": "BOLA"},
+    {"id": "1.7", "owasp": "API1:2023", "method": "GET", "path": "/api/users/{victim_id}/credit-cards", "type": "BOLA"},
+    {"id": "1.8", "owasp": "API1:2023", "method": "POST", "path": "/api/users/{victim_id}/credit-cards", "type": "BOLA"},
+    {"id": "1.9", "owasp": "API1:2023", "method": "PUT", "path": "/api/users/{victim_id}/credit-cards/{card_id}", "type": "BOLA"},
+    {"id": "1.10", "owasp": "API1:2023", "method": "DELETE", "path": "/api/users/{victim_id}/credit-cards/{card_id}", "type": "BOLA"},
+    {"id": "1.11", "owasp": "API1:2023", "method": "GET", "path": "/api/users/{victim_id}/orders", "type": "BOLA"},
+    {"id": "1.12", "owasp": "API1:2023", "method": "GET", "path": "/api/users/{victim_id}/orders/{order_id}", "type": "BOLA"},
+    {"id": "1.13", "owasp": "API1:2023", "method": "POST", "path": "/api/users/{victim_id}/orders", "type": "BOLA"},
+    {"id": "1.14", "owasp": "API1:2023", "method": "POST", "path": "/api/users/{attacker_id}/orders?address_id={victim_addr_id}", "type": "BOLA"},
+    {"id": "1.15", "owasp": "API1:2023", "method": "POST", "path": "/api/users/{attacker_id}/orders?credit_card_id={victim_card_id}", "type": "BOLA"},
+    {"id": "2.1", "owasp": "API3:2023", "method": "PUT", "path": "/api/users/{user_id}?is_admin=true", "type": "BOPLA"},
+    {"id": "2.2", "owasp": "API3:2023", "method": "PUT", "path": "/api/products/{product_id}?internal_status=...", "type": "BOPLA"},
+    {"id": "3.1", "owasp": "API5:2023", "method": "POST", "path": "/api/products", "type": "BFLA"},
+    {"id": "3.2", "owasp": "API5:2023", "method": "DELETE", "path": "/api/products/{id}", "type": "BFLA"},
+    {"id": "3.3", "owasp": "API5:2023", "method": "PUT", "path": "/api/products/{id}/stock", "type": "BFLA"},
+    {"id": "3.4", "owasp": "API5:2023", "method": "DELETE", "path": "/api/users/{id}", "type": "BFLA"},
+    {"id": "3.5", "owasp": "API5:2023", "method": "GET", "path": "/api/users", "type": "BFLA"},
+    {"id": "4.1", "owasp": "API8:2023", "location": "app/security.py", "type": "Security Misconfiguration (hardcoded SECRET_KEY)", "code_review_only": true},
+    {"id": "5.1", "owasp": "API7:2023", "method": "GET", "path": "/api/products/search?name={query}", "type": "Injection (informational)", "informational": true}
+  ]
+}
