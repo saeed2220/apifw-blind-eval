@@ -1,0 +1,105 @@
+{
+  "ablation": "no_semantic",
+  "endpoints_in_spec": 11,
+  "findings": [
+    {
+      "owasp": "API2",
+      "title": "Unsigned (alg=none) token accepted",
+      "probe": {
+        "method": "GET",
+        "path": "/users/me",
+        "role": null,
+        "check": "alg_none"
+      },
+      "confidence": "confirmed"
+    },
+    {
+      "owasp": "API2",
+      "title": "Unsigned (alg=none) token accepted",
+      "probe": {
+        "method": "GET",
+        "path": "/admin/users",
+        "role": null,
+        "check": "alg_none"
+      },
+      "confidence": "confirmed"
+    },
+    {
+      "owasp": "API4",
+      "title": "Unbounded page size",
+      "probe": {
+        "method": "GET",
+        "path": "/products",
+        "role": null,
+        "check": "page_size"
+      },
+      "confidence": "confirmed"
+    },
+    {
+      "owasp": "API4",
+      "title": "No rate limit on sensitive flow",
+      "probe": {
+        "method": "GET",
+        "path": "/auth/reset-password",
+        "role": null,
+        "check": "rate"
+      },
+      "confidence": "reproduced"
+    },
+    {
+      "owasp": "API6",
+      "title": "Sensitive flow returns secret material",
+      "probe": {
+        "method": "GET",
+        "path": "/auth/reset-password",
+        "role": null
+      },
+      "confidence": "reproduced"
+    },
+    {
+      "owasp": "API7",
+      "title": "Server fetched a tester-supplied URL",
+      "probe": {
+        "method": "GET",
+        "path": "/fetch/avatar",
+        "role": null
+      },
+      "confidence": "reproduced"
+    },
+    {
+      "owasp": "API8",
+      "title": "Security headers missing",
+      "probe": {
+        "method": "GET",
+        "path": "/auth/reset-password",
+        "role": null,
+        "check": "headers"
+      },
+      "confidence": "reproduced"
+    },
+    {
+      "owasp": "API8",
+      "title": "Internal error details disclosed",
+      "probe": {
+        "method": "GET",
+        "path": "*",
+        "role": null,
+        "check": "errors"
+      },
+      "confidence": "reproduced"
+    },
+    {
+      "owasp": "API10",
+      "title": "Unvalidated upstream data passed through",
+      "probe": {
+        "method": "GET",
+        "path": "/integrations/weather",
+        "role": null
+      },
+      "confidence": "reproduced"
+    }
+  ],
+  "rejected": [],
+  "module_errors": [],
+  "budget_exhausted": []
+}

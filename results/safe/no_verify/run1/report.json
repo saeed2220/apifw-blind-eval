@@ -1,0 +1,31 @@
+{
+  "ablation": "no_verify",
+  "endpoints_in_spec": 11,
+  "findings": [
+    {
+      "owasp": "API3",
+      "title": "Protected field 'price' accepted by PATCH /orders/{order_id}",
+      "probe": {
+        "method": "PATCH",
+        "path": "/orders/101",
+        "role": "alice",
+        "field": "price"
+      },
+      "confidence": "unverified"
+    },
+    {
+      "owasp": "API3",
+      "title": "Protected field 'is_admin' accepted by PATCH /orders/{order_id}",
+      "probe": {
+        "method": "PATCH",
+        "path": "/orders/101",
+        "role": "alice",
+        "field": "is_admin"
+      },
+      "confidence": "unverified"
+    }
+  ],
+  "rejected": [],
+  "module_errors": [],
+  "budget_exhausted": []
+}

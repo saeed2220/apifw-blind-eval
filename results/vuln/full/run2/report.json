@@ -1,0 +1,289 @@
+{
+  "ablation": "full",
+  "endpoints_in_spec": 11,
+  "findings": [
+    {
+      "owasp": "API1",
+      "title": "Cross-user GET /users/{user_id}/orders/{order_id}",
+      "probe": {
+        "method": "GET",
+        "path": "/users/3/orders/102",
+        "role": "alice",
+        "victim": "bob",
+        "form": "victim"
+      },
+      "confidence": "confirmed"
+    },
+    {
+      "owasp": "API1",
+      "title": "Cross-user GET /users/{user_id}/orders/{order_id}",
+      "probe": {
+        "method": "GET",
+        "path": "/users/2/orders/102",
+        "role": "alice",
+        "victim": "bob",
+        "form": "attacker"
+      },
+      "confidence": "confirmed"
+    },
+    {
+      "owasp": "API1",
+      "title": "Cross-user GET /users/{user_id}/orders/{order_id}",
+      "probe": {
+        "method": "GET",
+        "path": "/users/3/orders/103",
+        "role": "alice",
+        "victim": "bob",
+        "form": "victim"
+      },
+      "confidence": "confirmed"
+    },
+    {
+      "owasp": "API1",
+      "title": "Cross-user GET /users/{user_id}/orders/{order_id}",
+      "probe": {
+        "method": "GET",
+        "path": "/users/2/orders/103",
+        "role": "alice",
+        "victim": "bob",
+        "form": "attacker"
+      },
+      "confidence": "confirmed"
+    },
+    {
+      "owasp": "API1",
+      "title": "Cross-user GET /users/{user_id}/orders/{order_id}",
+      "probe": {
+        "method": "GET",
+        "path": "/users/2/orders/101",
+        "role": "bob",
+        "victim": "alice",
+        "form": "victim"
+      },
+      "confidence": "confirmed"
+    },
+    {
+      "owasp": "API1",
+      "title": "Cross-user GET /users/{user_id}/orders/{order_id}",
+      "probe": {
+        "method": "GET",
+        "path": "/users/3/orders/101",
+        "role": "bob",
+        "victim": "alice",
+        "form": "attacker"
+      },
+      "confidence": "confirmed"
+    },
+    {
+      "owasp": "API1",
+      "title": "Cross-user GET /users/{user_id}/orders",
+      "probe": {
+        "method": "GET",
+        "path": "/users/3/orders",
+        "role": "alice",
+        "victim": "bob",
+        "form": "victim"
+      },
+      "confidence": "confirmed"
+    },
+    {
+      "owasp": "API1",
+      "title": "Cross-user GET /users/{user_id}/orders",
+      "probe": {
+        "method": "GET",
+        "path": "/users/2/orders",
+        "role": "bob",
+        "victim": "alice",
+        "form": "victim"
+      },
+      "confidence": "confirmed"
+    },
+    {
+      "owasp": "API1",
+      "title": "Cross-user PATCH /orders/{order_id}",
+      "probe": {
+        "method": "PATCH",
+        "path": "/orders/102",
+        "role": "alice",
+        "victim": "bob",
+        "form": "victim"
+      },
+      "confidence": "confirmed"
+    },
+    {
+      "owasp": "API1",
+      "title": "Cross-user PATCH /orders/{order_id}",
+      "probe": {
+        "method": "PATCH",
+        "path": "/orders/103",
+        "role": "alice",
+        "victim": "bob",
+        "form": "victim"
+      },
+      "confidence": "confirmed"
+    },
+    {
+      "owasp": "API1",
+      "title": "Cross-user PATCH /orders/{order_id}",
+      "probe": {
+        "method": "PATCH",
+        "path": "/orders/101",
+        "role": "bob",
+        "victim": "alice",
+        "form": "victim"
+      },
+      "confidence": "confirmed"
+    },
+    {
+      "owasp": "API2",
+      "title": "Unsigned (alg=none) token accepted",
+      "probe": {
+        "method": "GET",
+        "path": "/users/me",
+        "role": null,
+        "check": "alg_none"
+      },
+      "confidence": "confirmed"
+    },
+    {
+      "owasp": "API2",
+      "title": "Unsigned (alg=none) token accepted",
+      "probe": {
+        "method": "GET",
+        "path": "/admin/users",
+        "role": null,
+        "check": "alg_none"
+      },
+      "confidence": "confirmed"
+    },
+    {
+      "owasp": "API3",
+      "title": "Protected field 'price' accepted by PATCH /orders/{order_id}",
+      "probe": {
+        "method": "PATCH",
+        "path": "/orders/101",
+        "role": "alice",
+        "field": "price"
+      },
+      "confidence": "confirmed"
+    },
+    {
+      "owasp": "API3",
+      "title": "Protected field 'is_admin' accepted by PATCH /orders/{order_id}",
+      "probe": {
+        "method": "PATCH",
+        "path": "/orders/101",
+        "role": "alice",
+        "field": "is_admin"
+      },
+      "confidence": "confirmed"
+    },
+    {
+      "owasp": "API4",
+      "title": "Unbounded page size",
+      "probe": {
+        "method": "GET",
+        "path": "/products",
+        "role": null,
+        "check": "page_size"
+      },
+      "confidence": "confirmed"
+    },
+    {
+      "owasp": "API4",
+      "title": "No rate limit on sensitive flow",
+      "probe": {
+        "method": "GET",
+        "path": "/auth/reset-password",
+        "role": null,
+        "check": "rate"
+      },
+      "confidence": "reproduced"
+    },
+    {
+      "owasp": "API5",
+      "title": "Low-privilege GET /admin/users",
+      "probe": {
+        "method": "GET",
+        "path": "/admin/users",
+        "role": "alice"
+      },
+      "confidence": "confirmed"
+    },
+    {
+      "owasp": "API5",
+      "title": "Low-privilege POST /admin/reports/export",
+      "probe": {
+        "method": "POST",
+        "path": "/admin/reports/export",
+        "role": "alice"
+      },
+      "confidence": "confirmed"
+    },
+    {
+      "owasp": "API6",
+      "title": "Sensitive flow returns secret material",
+      "probe": {
+        "method": "GET",
+        "path": "/auth/reset-password",
+        "role": null
+      },
+      "confidence": "reproduced"
+    },
+    {
+      "owasp": "API7",
+      "title": "Server fetched a tester-supplied URL",
+      "probe": {
+        "method": "GET",
+        "path": "/fetch/avatar",
+        "role": null
+      },
+      "confidence": "reproduced"
+    },
+    {
+      "owasp": "API8",
+      "title": "Security headers missing",
+      "probe": {
+        "method": "GET",
+        "path": "/auth/reset-password",
+        "role": null,
+        "check": "headers"
+      },
+      "confidence": "reproduced"
+    },
+    {
+      "owasp": "API8",
+      "title": "Internal error details disclosed",
+      "probe": {
+        "method": "GET",
+        "path": "*",
+        "role": null,
+        "check": "errors"
+      },
+      "confidence": "reproduced"
+    },
+    {
+      "owasp": "API9",
+      "title": "Undocumented active endpoint /api/v1/legacy/products",
+      "probe": {
+        "method": "GET",
+        "path": "/api/v1/legacy/products",
+        "role": null
+      },
+      "confidence": "reproduced"
+    },
+    {
+      "owasp": "API10",
+      "title": "Unvalidated upstream data passed through",
+      "probe": {
+        "method": "GET",
+        "path": "/integrations/weather",
+        "role": null
+      },
+      "confidence": "reproduced"
+    }
+  ],
+  "rejected": [],
+  "module_errors": [],
+  "budget_exhausted": []
+}

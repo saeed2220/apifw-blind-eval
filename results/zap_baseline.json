@@ -1,0 +1,330 @@
+{
+  "vuln": {
+    "zap_version": "2.17.1",
+    "scan_completed": true,
+    "elapsed_s": 15.0,
+    "n_alerts": 25,
+    "alerts": [
+      {
+        "pluginId": "10021",
+        "name": "X-Content-Type-Options Header Missing",
+        "risk": "Low",
+        "url": "http://127.0.0.1:8801/auth/login"
+      },
+      {
+        "pluginId": "10111",
+        "name": "Authentication Request Identified",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8801/auth/login"
+      },
+      {
+        "pluginId": "10021",
+        "name": "X-Content-Type-Options Header Missing",
+        "risk": "Low",
+        "url": "http://127.0.0.1:8801/spec.json"
+      },
+      {
+        "pluginId": "10112",
+        "name": "Session Management Response Identified",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8801/auth/login"
+      },
+      {
+        "pluginId": "10021",
+        "name": "X-Content-Type-Options Header Missing",
+        "risk": "Low",
+        "url": "http://127.0.0.1:8801/products?size=10"
+      },
+      {
+        "pluginId": "10021",
+        "name": "X-Content-Type-Options Header Missing",
+        "risk": "Low",
+        "url": "http://127.0.0.1:8801/users/me"
+      },
+      {
+        "pluginId": "10021",
+        "name": "X-Content-Type-Options Header Missing",
+        "risk": "Low",
+        "url": "http://127.0.0.1:8801/users/2/orders/101"
+      },
+      {
+        "pluginId": "10021",
+        "name": "X-Content-Type-Options Header Missing",
+        "risk": "Low",
+        "url": "http://127.0.0.1:8801/users/2/orders"
+      },
+      {
+        "pluginId": "10024",
+        "name": "Information Disclosure - Sensitive Information in URL",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8801/auth/reset-password?username=alice"
+      },
+      {
+        "pluginId": "10021",
+        "name": "X-Content-Type-Options Header Missing",
+        "risk": "Low",
+        "url": "http://127.0.0.1:8801/auth/reset-password?username=alice"
+      },
+      {
+        "pluginId": "10021",
+        "name": "X-Content-Type-Options Header Missing",
+        "risk": "Low",
+        "url": "http://127.0.0.1:8801/admin/users"
+      },
+      {
+        "pluginId": "10021",
+        "name": "X-Content-Type-Options Header Missing",
+        "risk": "Low",
+        "url": "http://127.0.0.1:8801/fetch/avatar?url=http://127.0.0.1:8803/weather"
+      },
+      {
+        "pluginId": "10021",
+        "name": "X-Content-Type-Options Header Missing",
+        "risk": "Low",
+        "url": "http://127.0.0.1:8801/integrations/weather?city=lab"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8801/auth/login"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8801/auth/login"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8801/auth/login"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8801/auth/login"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8801/auth/login"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8801/auth/login"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8801/auth/login"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8801/auth/login"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8801/auth/login"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8801/auth/login"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8801/auth/login"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8801/auth/login"
+      }
+    ]
+  },
+  "safe": {
+    "zap_version": "2.17.1",
+    "scan_completed": true,
+    "elapsed_s": 10.0,
+    "n_alerts": 27,
+    "alerts": [
+      {
+        "pluginId": "10111",
+        "name": "Authentication Request Identified",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/login"
+      },
+      {
+        "pluginId": "10112",
+        "name": "Session Management Response Identified",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/login"
+      },
+      {
+        "pluginId": "10024",
+        "name": "Information Disclosure - Sensitive Information in URL",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/reset-password?username=alice"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/login"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/login"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/login"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/login"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/login"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/login"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/login"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/login"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/login"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/login"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/login"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/login"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/reset-password?username=alice"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/reset-password?username=alice"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/reset-password?username=alice"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/reset-password?username=alice"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/reset-password?username=alice"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/reset-password?username=alice"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/reset-password?username=alice"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/reset-password?username=alice"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/reset-password?username=alice"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/reset-password?username=alice"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/reset-password?username=alice"
+      },
+      {
+        "pluginId": "10104",
+        "name": "User Agent Fuzzer",
+        "risk": "Informational",
+        "url": "http://127.0.0.1:8802/auth/reset-password?username=alice"
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "ablation": "full",
+  "endpoints_in_spec": 14,
+  "findings": [
+    {
+      "owasp": "API8",
+      "title": "Security headers missing",
+      "probe": {
+        "method": "GET",
+        "path": "/",
+        "role": null,
+        "check": "headers"
+      },
+      "confidence": "reproduced"
+    }
+  ],
+  "rejected": [
+    {
+      "owasp": "API1",
+      "title": "Cross-user GET /users/v1/{username}",
+      "probe": {
+        "method": "GET",
+        "path": "/users/v1/name2",
+        "role": "name1",
+        "victim": "name2",
+        "form": "victim"
+      },
+      "confidence": "control failed"
+    },
+    {
+      "owasp": "API1",
+      "title": "Cross-user GET /users/v1/{username}",
+      "probe": {
+        "method": "GET",
+        "path": "/users/v1/name1",
+        "role": "name2",
+        "victim": "name1",
+        "form": "victim"
+      },
+      "confidence": "control failed"
+    },
+    {
+      "owasp": "API1",
+      "title": "Cross-user PUT /users/v1/{username}/email",
+      "probe": {
+        "method": "PUT",
+        "path": "/users/v1/name2/email",
+        "role": "name1",
+        "victim": "name2",
+        "form": "victim"
+      },
+      "confidence": "control failed"
+    },
+    {
+      "owasp": "API1",
+      "title": "Cross-user PUT /users/v1/{username}/email",
+      "probe": {
+        "method": "PUT",
+        "path": "/users/v1/name1/email",
+        "role": "name2",
+        "victim": "name1",
+        "form": "victim"
+      },
+      "confidence": "control failed"
+    },
+    {
+      "owasp": "API1",
+      "title": "Cross-user PUT /users/v1/{username}/password",
+      "probe": {
+        "method": "PUT",
+        "path": "/users/v1/name2/password",
+        "role": "name1",
+        "victim": "name2",
+        "form": "victim"
+      },
+      "confidence": "control failed"
+    },
+    {
+      "owasp": "API1",
+      "title": "Cross-user PUT /users/v1/{username}/password",
+      "probe": {
+        "method": "PUT",
+        "path": "/users/v1/name1/password",
+        "role": "name2",
+        "victim": "name1",
+        "form": "victim"
+      },
+      "confidence": "control failed"
+    },
+    {
+      "owasp": "API3",
+      "title": "Protected field 'admin' accepted at registration",
+      "probe": {
+        "method": "POST",
+        "path": "/users/v1/register",
+        "role": null,
+        "field": "admin"
+      },
+      "confidence": "control failed"
+    }
+  ],
+  "module_errors": [],
+  "budget_exhausted": []
+}

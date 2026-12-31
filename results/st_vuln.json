@@ -1,0 +1,181 @@
+{
+  "schemathesis_version": "4.36.5",
+  "command": "st run http://127.0.0.1:8801/spec.json --max-examples=30 --checks=all --report-json-path=/tmp/st_vuln.json",
+  "seed": 272942264902703744500800467186624589441,
+  "started_at": "2026-12-30T00:02:19.100988+00:00",
+  "running_time": 55.845872926000084,
+  "stop_reason": "completed",
+  "complete": true,
+  "exit_code": 1,
+  "operations": {
+    "total": 11,
+    "selected": 11,
+    "tested": 11,
+    "errored": 0,
+    "skipped": 0,
+    "skip_reasons": []
+  },
+  "phases": {
+    "examples": {
+      "status": "skip",
+      "skip_reason": null
+    },
+    "coverage": {
+      "status": "failure",
+      "skip_reason": null
+    },
+    "fuzzing": {
+      "status": "error",
+      "skip_reason": null
+    },
+    "stateful": {
+      "status": "skip",
+      "skip_reason": "not_applicable"
+    }
+  },
+  "test_cases": {
+    "generated": 258,
+    "with_failures": 14,
+    "unique_failures": 18,
+    "without_checks": 0,
+    "errored": 4
+  },
+  "failures": [
+    {
+      "type": "RejectedPositiveData",
+      "code": "ST202",
+      "title": "Schema-valid request rejected",
+      "severity": "medium",
+      "count": 5,
+      "operations": [
+        "GET /auth/reset-password",
+        "GET /fetch/avatar",
+        "GET /products",
+        "POST /auth/login"
+      ]
+    },
+    {
+      "type": "UndefinedStatusCode",
+      "code": "ST103",
+      "title": "Undocumented status code",
+      "severity": "medium",
+      "count": 13,
+      "operations": [
+        "GET /admin/users",
+        "GET /auth/reset-password",
+        "GET /fetch/avatar",
+        "GET /products",
+        "GET /users/me",
+        "GET /users/{user_id}/orders",
+        "GET /users/{user_id}/orders/{order_id}",
+        "PATCH /orders/{order_id}",
+        "POST /admin/reports/export",
+        "POST /auth/login"
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "title": "Network Error",
+      "count": 1
+    }
+  ],
+  "baseline": null,
+  "filtered": 0,
+  "warnings": {
+    "missing_auth": [
+      "GET /admin/users",
+      "GET /users/me",
+      "GET /users/{user_id}/orders",
+      "GET /users/{user_id}/orders/{order_id}",
+      "PATCH /orders/{order_id}",
+      "POST /admin/reports/export",
+      "POST /auth/login"
+    ],
+    "base_url_mismatch": [],
+    "missing_test_data": [],
+    "validation_mismatch": [],
+    "missing_deserializer": [],
+    "unused_openapi_auth": [],
+    "unsupported_regex": [],
+    "method_not_allowed": [],
+    "constants_extraction": [],
+    "unmatched_filter": [],
+    "unresolvable_reference": [],
+    "unsupported_field": [],
+    "low_valid_rate": [],
+    "rate_limited": [],
+    "not_served": [],
+    "dictionary_mismatch": []
+  },
+  "valid_rates": {
+    "GET /auth/reset-password": {
+      "coverage": {
+        "accepted": 1,
+        "unreachable": 0,
+        "conflicts": 0,
+        "rejected": 0
+      },
+      "fuzzing": {
+        "accepted": 5,
+        "unreachable": 0,
+        "conflicts": 0,
+        "rejected": 6
+      }
+    },
+    "GET /fetch/avatar": {
+      "coverage": {
+        "accepted": 0,
+        "unreachable": 0,
+        "conflicts": 0,
+        "rejected": 1
+      },
+      "fuzzing": {
+        "accepted": 0,
+        "unreachable": 0,
+        "conflicts": 0,
+        "rejected": 13
+      }
+    },
+    "GET /integrations/weather": {
+      "coverage": {
+        "accepted": 1,
+        "unreachable": 0,
+        "conflicts": 0,
+        "rejected": 0
+      },
+      "fuzzing": {
+        "accepted": 17,
+        "unreachable": 0,
+        "conflicts": 0,
+        "rejected": 0
+      }
+    },
+    "GET /products": {
+      "coverage": {
+        "accepted": 1,
+        "unreachable": 0,
+        "conflicts": 0,
+        "rejected": 0
+      },
+      "fuzzing": {
+        "accepted": 16,
+        "unreachable": 0,
+        "conflicts": 0,
+        "rejected": 5
+      }
+    },
+    "POST /auth/login": {
+      "fuzzing": {
+        "accepted": 0,
+        "unreachable": 0,
+        "conflicts": 0,
+        "rejected": 3
+      }
+    }
+  },
+  "auth": {
+    "reauth_count": 0,
+    "reauth_broke": false
+  }
+}
