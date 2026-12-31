@@ -3,7 +3,7 @@ Requirements: Python 3.12, fastapi, uvicorn, httpx, pyyaml, scipy, pytest. Basel
 
 SynthShop (development benchmark):
     python3 scripts/run_matrix.py vuln && python3 scripts/run_matrix.py safe && python3 scripts/run_matrix.py stats
-VAmPI (independent; not bundled, get https://github.com/erev0s/VAmPI and install its requirements):
+VAmPI (second, non-blind, non-independent; not bundled, get https://github.com/erev0s/VAmPI and install its requirements):
     python3 scripts/run_vampi.py /path/to/VAmPI /path/to/vampi-venv/bin/python
 Tests: python3 -m pytest tests
 
