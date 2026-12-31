@@ -1,0 +1,10 @@
+spec_path: /openapi.json
+accounts:
+  - {username: admin, password: pass1, role: admin}
+  - {username: name1, password: pass1, role: customer}
+  - {username: name2, password: pass2, role: customer}
+login: {path: /users/v1/login, token_field: auth_token}
+owner_fields: [owner, user, username]
+protected_fields: {admin: true}
+# side-effecting operations: never called (added in v4; NOT part of the frozen VAmPI run)
+exclude_paths: [/createdb]

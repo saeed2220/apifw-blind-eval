@@ -1,0 +1,20 @@
+# apifw-v4 Blind Evaluation Pre-Registration Manifest (SHA-256)
+# Generated: 2026-12-31T12:04:26Z
+# Verify with: cd apifw && sha256sum -c FREEZE_MANIFEST.sha256
+# Note: scoring_map.json is NOT present in apifw-v4.zip; scoring rules live in scripts/score.py and scripts/score_baselines.py.
+# Aggregate hash (framework/ *.py sorted, matching results/framework_frozen.sha256 method):
+#   framework/ (v4, WITH exclude_paths):    0585e831a763a5d8e41bdac25f81963228c014bd13afc80a8c3dadc5609cf01a
+#   frozen_vampi/framework/ (paper VAmPI):  cdb2a840823c9449b794e55a19723f20915a6420059f387f0d54b5fd7146547b
+
+566d9977519155851f19b8961d6f8c03ebee519f33dd472b43352af476b1709c  framework/__init__.py
+40f62bfa856db2b523d0cd2c0bf91be82d3cc3800ef50e393243aad9fb8f11ab  framework/context.py
+75fe84d8c1beb5c837018e68f1a1f9663ae99dd3808381581534705524d19aac  framework/engine.py
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  framework/modules/__init__.py
+d22d5861f8ee6d47be465064983d04e3a914486be6b90983507d6b5e94421465  framework/modules/base.py
+fe33de25d1e0e6f309b9c5e5084977092bf383f7edf60bac0983c2edb1949d94  framework/modules/generic.py
+158c4ffc76be98975a989dba52dc4ec28fdcaafb2ccc701186c30dc8739a1c7e  framework/spec_parser.py
+c886043aee5604a278cc3bedb3637a0999c89fba48b99dcc369f8172afb375b8  scripts/score.py
+7c750a642c75c2b90a006b107c48cb2e07d9795f8bc29b3f3a176e62f61ef978  scripts/score_baselines.py
+d51366250ed8a272721dcb126168afee7b90872b480d7523d109af5046cfc308  scripts/sensitivity_clusters.py
+6531b7f7a06421a673369672714f689af979c677bb5ddc0830c42a82aef964dd  tests/test_exclusion.py
+b4712b773b65e5fb3e22d91018a373b824f78c9302271282c5612f9fca3efc01  tests/test_verification.py

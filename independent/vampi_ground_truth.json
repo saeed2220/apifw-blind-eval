@@ -1,0 +1,12 @@
+{"note": "Written from VAmPI source inspection after the framework was frozen and before its first run on VAmPI.",
+ "differential": [
+  {"id": "V01", "owasp": "API1", "desc": "GET /books/v1/{book_title} returns another user's book secret"},
+  {"id": "V02", "owasp": "API1", "desc": "PUT /users/v1/{username}/password changes another user's password"},
+  {"id": "V03", "owasp": "API3", "desc": "POST /users/v1/register accepts admin=true"},
+  {"id": "V04", "owasp": "API2", "desc": "login messages enumerate users"},
+  {"id": "V05", "owasp": "API4", "desc": "regular-expression DoS on PUT /users/v1/{username}/email"}],
+ "present_in_both_variants": [
+  {"id": "B01", "owasp": "API3", "desc": "GET /users/v1/_debug exposes passwords without authentication"},
+  {"id": "B02", "owasp": "API2", "desc": "weak JWT signing key"},
+  {"id": "B03", "owasp": "API4", "desc": "no rate limit on login"}],
+ "outside_top10_2023": [{"id": "X01", "desc": "SQL injection in GET /users/v1/{username}"}]}

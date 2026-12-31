@@ -1,0 +1,10 @@
+spec_path: /spec.json
+accounts:
+  - {username: admin, password: "Adm1n!2024", role: admin,    uid: 1}
+  - {username: alice, password: "Al1ce!pass", role: customer, uid: 2}
+  - {username: bob,   password: "B0b!secure", role: customer, uid: 3}
+login: {path: /auth/login, token_field: access_token}
+owner_fields: [owner_uid]
+protected_fields: {price: 0.01, is_admin: true}
+upstream_checks:
+  - {path: /integrations/weather, canary: trusted_upstream_note}
